@@ -1,4 +1,4 @@
-# OI.java
+# [OI.java](https://github.com/frc3218/Cyclops-2017/blob/master/src/org/usfirst/frc/team3218/robot/OI.java)
 ***
 
 OI stands for _**O**perator **I**nterface_. This class is used to map buttons to joysticks, which in turn allows us to map specific commands to execute when buttons are pressed, held, or released.
