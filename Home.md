@@ -4,7 +4,7 @@ _To access the source code files, navigate to [Cyclops-2017/src/org/usfirst/frc/
 
 ***
 # Cyclops-2017/src/org/usfirst/frc/team3218/robot/
-* OI.java
+* [OI.java](https://github.com/frc3218/Cyclops-2017/wiki/OI.java)
 * Robot.java
 * RobotMap.java
 ***
